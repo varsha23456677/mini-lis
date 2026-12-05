@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Lis.Application\Lis.Application.csproj" />
+    <ProjectReference Include="..\Lis.Domain\Lis.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>

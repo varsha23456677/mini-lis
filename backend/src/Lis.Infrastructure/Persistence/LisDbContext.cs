@@ -15,5 +15,7 @@ public class LisDbContext : DbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(LisDbContext).Assembly);
+        LisModelConventions.ApplySoftDeleteQueryFilters(modelBuilder);
+        LisModelConventions.PreserveExistingTimestampStorage(modelBuilder);
     }
 }
